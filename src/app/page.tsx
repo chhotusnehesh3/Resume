@@ -16,7 +16,8 @@ import {
   BookOpen, 
   Sun, 
   Moon,
-  Award
+  Award,
+  Download
 } from "lucide-react";
 
 // Brand icons
@@ -92,6 +93,9 @@ export default function Home() {
              <div className={`${styles.navItem} ${styles.hideMobile}`}>
                <MapPin size={14} /> <span className={`${styles.navText} mono`}>Navi Mumbai, IN</span>
              </div>
+             <a href="/Snehesh-Mundale-Resume.pdf" download="Snehesh-Mundale-Resume.pdf" className={styles.navItem} aria-label="Download resume">
+               <Download size={14} /> <span className={`${styles.navText} mono`}>Resume</span>
+             </a>
              
              <button 
                onClick={toggleTheme} 
@@ -125,6 +129,15 @@ export default function Home() {
                <MapPin size={14} /> <span>Navi Mumbai, IN</span>
              </div>
            </div>
+             <a
+               href="/Snehesh-Mundale-Resume.pdf"
+               download="Snehesh-Mundale-Resume.pdf"
+               className={styles.resumeDownload}
+               aria-label="Download Snehesh Mundale resume"
+             >
+               <Download size={18} />
+               <span className="mono">Download Resume</span>
+             </a>
         </div>
       </section>
 
@@ -134,13 +147,11 @@ export default function Home() {
         <TerminalFrame title="profile_summary.log">
           <div className={styles.profileContent}>
             <p>
-              Software Engineer with 2+ years of experience in software engineering, full-stack development, backend development, 
-              and enterprise application development. Extensive experience in <strong>Golang</strong>, <strong>REST API development</strong>, <strong>relational database design</strong>, 
-              <strong>SQL</strong>, <strong>React JS</strong>, <strong>microservices</strong>, and <strong>scalable system design</strong>. Hands-on experience building CRM, ERP, CPaaS, workflow automation, 
-              KPI dashboards, secure document management systems, and analytics platforms. Proven ability to improve process efficiency, automate operations, 
-              optimize performance, maintain data integrity, and collaborate with cross-functional teams in Agile environments. 
-              Seeking Software Engineer, Backend Engineer, or Full-Stack Engineer roles focused on high-scale systems, backend services, APIs, 
-              cloud infrastructure, and business-critical platforms.
+              Software Engineer with <strong>2.8+ years of experience</strong> building enterprise applications, CPaaS platforms, and data-driven analytics systems.
+              Strong expertise in <strong>Go (Golang)</strong>, <strong>REST APIs</strong>, <strong>microservices</strong>, and <strong>React JS</strong>, with hands-on experience in SMS, RCS, and WhatsApp
+              integrations and enterprise messaging workflows. Experienced in business requirement analysis, translating stakeholder needs into scalable technical
+              solutions, cross-functional collaboration, revenue workflows, and KPI-driven product improvements. Skilled in API integration, product workflow
+              optimization, stakeholder coordination, and delivering scalable enterprise solutions.
             </p>
           </div>
         </TerminalFrame>
@@ -173,10 +184,25 @@ export default function Home() {
             <div className={styles.skillTags}>
               <span className="mono">REST APIs</span>
               <span className="mono">Node.js</span>
+              <span className="mono">Express</span>
               <span className="mono">Goroutines</span>
               <span className="mono">Microservices</span>
               <span className="mono">Auth (JWT/OAuth2)</span>
               <span className="mono">Clean Architecture</span>
+            </div>
+          </div>
+
+          <div className={`${styles.skillCategoryCard} ${styles.programming}`}>
+            <div className={styles.categoryHeader}>
+              <Code2 size={18} className={styles.categoryIcon} />
+              <h3 className="mono">Frontend</h3>
+            </div>
+            <div className={styles.skillTags}>
+              <span className="mono">React JS</span>
+              <span className="mono">HTML5</span>
+              <span className="mono">CSS3</span>
+              <span className="mono">SCSS</span>
+              <span className="mono">Responsive UI</span>
             </div>
           </div>
 
@@ -188,11 +214,12 @@ export default function Home() {
             <div className={styles.skillTags}>
               <span className="mono">MySQL</span>
               <span className="mono">PostgreSQL</span>
-              <span className="mono">Oracle SQL</span>
-              <span className="mono">RDBMS</span>
+              <span className="mono">Oracle</span>
               <span className="mono">MongoDB</span>
-              <span className="mono">VectorDB</span>
               <span className="mono">Redis</span>
+              <span className="mono">ELK</span>
+              <span className="mono">RDBMS</span>
+              <span className="mono">VectorDB</span>
             </div>
           </div>
 
@@ -203,24 +230,29 @@ export default function Home() {
             </div>
             <div className={styles.skillTags}>
               <span className="mono">Docker</span>
-              <span className="mono">Git/Azure</span>
-              <span className="mono">K8s</span>
+              <span className="mono">Kubernetes</span>
+              <span className="mono">Git/Azure Repos</span>
               <span className="mono">CI/CD</span>
+              <span className="mono">GCP</span>
               <span className="mono">AWS</span>
               <span className="mono">GCS</span>
               <span className="mono">Linux</span>
+              <span className="mono">Jenkins</span>
+              <span className="mono">Azure Repos</span>
             </div>
           </div>
 
           <div className={`${styles.skillCategoryCard} ${styles.ai}`}>
             <div className={styles.categoryHeader}>
               <Terminal size={18} className={styles.categoryIcon} />
-              <h3 className="mono">AI_Productivity</h3>
+              <h3 className="mono">Automation</h3>
             </div>
             <div className={styles.skillTags}>
+              <span className="mono">n8n</span>
+              <span className="mono">Webhooks</span>
+              <span className="mono">Business Process Automation</span>
               <span className="mono">Claude</span>
               <span className="mono">Figma</span>
-              <span className="mono">n8n</span>
               <span className="mono">GoogleFlow</span>
               <span className="mono">ChatGPT</span>
               <span className="mono">Copilot</span>
@@ -250,8 +282,10 @@ export default function Home() {
               <span className="mono">Git</span>
               <span className="mono">VS Code</span>
               <span className="mono">Postman</span>
-              <span className="mono">Eclipse</span>
+              <span className="mono">Swagger/OpenAPI</span>
               <span className="mono">IntelliJ</span>
+              <span className="mono">Jenkins</span>
+              <span className="mono">Eclipse</span>
               <span className="mono">DBeaver</span>
             </div>
           </div>
@@ -274,24 +308,48 @@ export default function Home() {
       {/* Work Experience */}
       <section id="experience" className={`${styles.section} reveal`}>
         <h2 className={`${styles.sectionTitle} mono`}>// 03. Experience</h2>
-        <TerminalFrame title="work_history.sh">
-          <div className={styles.experienceCard}>
-            <div className={styles.cardHeader}>
-              <h3 className={`${styles.company} mono`}>Jio Platforms Limited</h3>
-              <span className={`${styles.date} mono`}>2024 - PRESENT</span>
+        <div className={styles.projectGrid}>
+          <TerminalFrame title="work_history.sh">
+            <div className={styles.experienceCard}>
+              <div className={styles.cardHeader}>
+                <h3 className={`${styles.company} mono`}>Jio Platforms Limited</h3>
+                <span className={`${styles.date} mono`}>May 2024 - Aug 2026</span>
+              </div>
+              <p className={`${styles.jobTitle} mono`}>Software Development Engineer-1</p>
+              <ul className={styles.bulletList}>
+                <li>Built and delivered internal <strong>CPaaS enterprise platforms</strong>, including <strong>JioCX CoreOps</strong>, supporting SMS, RCS, WhatsApp, EasyPhone, and Voice services, improving <strong>data visibility by 45%</strong> and <strong>operational efficiency by 20%</strong>.</li>
+                <li>Worked across frontend and backend to build <strong>scalable, high-availability applications</strong> using Golang and React, leveraging <strong>profiling (pprof)</strong> and benchmarking to identify bottlenecks.</li>
+                <li>Architected and refined <strong>relational data models</strong> and database schemas, improving query performance by <strong>25%</strong> while ensuring data integrity and consistency.</li>
+                <li>Constructed and optimized <strong>RESTful APIs</strong> and backend services for system integrations and analytics pipelines, improving response times by <strong>20%</strong>.</li>
+                <li>Established a secure <strong>document management system</strong> using GCS with encryption, <strong>RBAC</strong>, watermarking, and audit logging, leveraging WebSockets for real-time updates.</li>
+                <li>Streamlined and automated <strong>internal workflows, alerts, and support processes</strong>, reducing manual effort by <strong>40%</strong> and improving turnaround time.</li>
+                <li>Collaborated with cross-functional teams to resolve issues, reducing customer onboarding time to <strong>&lt;1 day</strong>.</li>
+                <li>Architected and delivered <strong>JioCX CoreOps</strong>, an enterprise CPaaS platform spanning SMS, RCS, WhatsApp, EasyPhone, and Voice, improving data visibility by <strong>45%</strong> and operational efficiency by <strong>20%</strong>.</li>
+                <li>Collaborated with Product, Sales, Legal, and Finance stakeholders to translate business requirements into scalable technical solutions across enterprise modules.</li>
+                <li>Built messaging analytics and KPI dashboards for traffic, revenue trends, client performance, and product utilization.</li>
+                <li>Developed and optimized Golang REST APIs and microservices, reducing average response time by <strong>20%</strong>.</li>
+                <li>Improved MySQL/PostgreSQL query performance by <strong>25%</strong> through indexing, schema design, and query optimization.</li>
+                <li>Implemented GCS document management with AES encryption, <strong>RBAC</strong>, watermarking, and audit logging.</li>
+                <li>Automated workflows, alerts, and support processes with backend orchestration and n8n, eliminating <strong>40%</strong> of manual effort.</li>
+                <li>Reduced customer onboarding cycle time from 2–3 days to <strong>under 1 day</strong> and introduced monthly revenue forecasting.</li>
+              </ul>
             </div>
-            <p className={`${styles.jobTitle} mono`}>Software Development Engineer-1</p>
-            <ul className={styles.bulletList}>
-              <li>Built and delivered internal <strong>CPaaS enterprise platforms</strong>, including <strong>JioCX CoreOps</strong>, supporting SMS, RCS, WhatsApp, EasyPhone, and Voice services, improving <strong>data visibility by 45%</strong> and <strong>operational efficiency by 20%</strong>.</li>
-              <li>Worked across frontend and backend to build <strong>scalable, high-availability applications</strong> using Golang and React, leveraging <strong>profiling (pprof)</strong> and benchmarking to identify bottlenecks.</li>
-              <li>Architected and refined <strong>relational data models</strong> and database schemas, improving query performance by <strong>25%</strong> while ensuring data integrity and consistency.</li>
-              <li>Constructed and optimized <strong>RESTful APIs</strong> and backend services for system integrations and analytics pipelines, improving response times by <strong>20%</strong>.</li>
-              <li>Established a secure <strong>document management system</strong> using GCS with encryption, <strong>RBAC</strong>, watermarking, and audit logging, leveraging WebSockets for real-time updates.</li>
-              <li>Streamlined and automated <strong>internal workflows, alerts, and support processes</strong>, reducing manual effort by <strong>40%</strong> and improving turnaround time.</li>
-              <li>Collaborated with cross-functional teams to resolve issues, reducing customer onboarding time to <strong>&lt;1 day</strong>.</li>
-            </ul>
-          </div>
-        </TerminalFrame>
+          </TerminalFrame>
+          <TerminalFrame title="current_role.sh">
+            <div className={styles.experienceCard}>
+              <div className={styles.cardHeader}>
+                <h3 className={`${styles.company} mono`}>ICICI Lombard General Insurance</h3>
+                <span className={`${styles.date} mono`}>Sep 2026 - Present</span>
+              </div>
+              <p className={`${styles.jobTitle} mono`}>Software Development Engineer - Mumbai, India</p>
+              <ul className={styles.bulletList}>
+                <li>Developing backend services for <strong>AutoNinja CRM</strong>, supporting sales, service, insurance, and customer management workflows.</li>
+                <li>Building REST APIs and backend services with <strong>Golang and Python</strong>, using PostgreSQL for business workflows and data management.</li>
+                <li>Working on CRM integrations, database optimization, debugging, and performance improvements for reliable, scalable services.</li>
+              </ul>
+            </div>
+          </TerminalFrame>
+        </div>
       </section>
 
       {/* Projects */}
@@ -312,8 +370,10 @@ export default function Home() {
                 <li>Integrated financial records including <strong>Tally data</strong>, purchase orders, and billing documents to maintain auditable transactions.</li>
                 <li>Enabled internal collaboration through <strong>Notes, Chat, Audit Logs, Call Logs, Call Transcripts</strong>, and automated email alerts.</li>
               </ul>
+              <p className={styles.tagline}><strong>Languages &amp; Frameworks:</strong> Go, React JS, SQL</p>
               <div className={styles.techStack}>
                 <span className={`${styles.tag} mono`}>Golang</span>
+                <span className={`${styles.tag} mono`}>React JS</span>
                 <span className={`${styles.tag} mono`}>GCS</span>
                 <span className={`${styles.tag} mono`}>PostgreSQL</span>
                 <span className={`${styles.tag} mono`}>RBAC</span>
@@ -333,10 +393,13 @@ export default function Home() {
                 <li>Engineered <strong>Automated Alerting systems and Auto-Emailers</strong> that trigger based on intelligently detected traffic reductions or anomalies, ensuring proactive support.</li>
                 <li>Enabled business leaders to analyze client engagement and performance trends through centralized real-time traffic analytics across the entire CPaaS ecosystem.</li>
               </ul>
+              <p className={styles.tagline}><strong>Languages &amp; Frameworks:</strong> Go, React JS, SQL</p>
               <div className={styles.techStack}>
                 <span className={`${styles.tag} mono`}>Go</span>
+                <span className={`${styles.tag} mono`}>React JS</span>
                 <span className={`${styles.tag} mono`}>SQL</span>
                 <span className={`${styles.tag} mono`}>Redis</span>
+                <span className={`${styles.tag} mono`}>Elastic</span>
                 <span className={`${styles.tag} mono`}>Analytics</span>
                 <span className={`${styles.tag} mono`}>Automation</span>
               </div>
@@ -354,14 +417,19 @@ export default function Home() {
                 <li>Delivered backend services in <strong>Golang</strong> and a responsive frontend using <strong>React JS</strong>.</li>
                 <li>Integrated <strong>MediaPipe</strong> for advanced proctoring and <strong>Judge0</strong> for secure, scalable coding compilers.</li>
                 <li>Implemented <strong>unit and integration tests</strong> to validate business logic and ensure API reliability.</li>
-                <li>Optimized system performance integrating <strong>Redis caching</strong> to support concurrent exam sessions and scalability.</li>
+                <li>Managed exam scheduling, candidate lifecycle, result processing, and administrative workflows with a focus on unit testing.</li>
+                <li>Integrated <strong>Redis caching</strong> for session state and database load reduction during peak concurrent exams.</li>
+                <li>Used <strong>Google Cloud Storage (GCS)</strong> for cloud document storage.</li>
               </ul>
+              <p className={styles.tagline}><strong>Languages &amp; Frameworks:</strong> Go, React JS, SQL</p>
               <div className={styles.techStack}>
                 <span className={`${styles.tag} mono`}>Golang</span>
                 <span className={`${styles.tag} mono`}>React JS</span>
+                <span className={`${styles.tag} mono`}>GCS</span>
+                <span className={`${styles.tag} mono`}>PostgreSQL</span>
+                <span className={`${styles.tag} mono`}>Redis</span>
                 <span className={`${styles.tag} mono`}>MediaPipe</span>
                 <span className={`${styles.tag} mono`}>Judge0</span>
-                <span className={`${styles.tag} mono`}>Redis</span>
               </div>
             </div>
           </TerminalFrame>
@@ -427,7 +495,7 @@ export default function Home() {
       {/* Footer */}
       <footer className={styles.footer}>
         <p className="mono">terminate --session=now</p>
-        <p className="mono" style={{ opacity: 0.5, fontSize: '0.8rem' }}>© {new Date().getFullYear()} Snehesh Mundale | built_with_next_v15</p>
+        <p className="mono" style={{ opacity: 0.5, fontSize: '0.8rem' }}>© {new Date().getFullYear()} Snehesh Mundale | built_with_next.js</p>
       </footer>
       </main>
     </>

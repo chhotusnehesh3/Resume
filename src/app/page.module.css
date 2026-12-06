@@ -88,6 +88,27 @@
   color: var(--text-secondary);
 }
 
+.resumeDownload {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 24px;
+  padding: 12px 18px;
+  border: 1px solid var(--accent-color);
+  border-radius: 12px;
+  background: var(--accent-glow);
+  color: var(--text-primary);
+  font-weight: 700;
+  transition: var(--transition);
+}
+
+.resumeDownload:hover {
+  transform: translateY(-3px);
+  background: var(--accent-color);
+  color: var(--bg-color);
+}
+
 .contactItem {
   display: flex;
   align-items: center;
@@ -530,6 +551,8 @@
 
 @media (max-width: 600px) {
   .hero { padding: 80px 15px; }
+  .name { font-size: clamp(1.25rem, 8vw, 2rem); }
+  .skillsGrid { grid-template-columns: minmax(0, 1fr); }
   .contactInfo { flex-direction: column; gap: 10px; }
   .eduTimeline { padding-left: 20px; }
   .eduNode::before { left: -31px; }
